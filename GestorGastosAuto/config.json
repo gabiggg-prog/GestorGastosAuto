@@ -1,0 +1,17 @@
+{
+  "categorias": {
+    "Supermercado": ["mercadona", "carrefour", "lidl", "dia ", "alcampo"],
+    "Transporte": ["metro", "renfe", "emt", "gasolina", "repsol", "cabify", "bicimad"],
+    "Ocio": ["cine", "netflix", "spotify", "steam", "bar ", "restaurante", "burger", "pizza", "mcdonald", "kfc", "glovo", "just eat"],
+    "Suscripciones": ["amazon prime", "icloud", "gimnasio", "basic-fit"],
+    "Ropa": ["zara", "pull&bear", "decathlon", "primark"],
+    "Formación": ["libreria", "udemy", "matricula", "copisteria"],
+    "Hogar": ["alquiler", "luz", "agua", "internet", "movistar", "ikea"]
+  },
+  "presupuestos": {
+    "Supermercado": 200,
+    "Ocio": 80,
+    "Transporte": 60,
+    "Ropa": 50
+  }
+}
